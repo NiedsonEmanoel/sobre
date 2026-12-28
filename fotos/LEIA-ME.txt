@@ -1,0 +1,2 @@
+Fotos da equipe: quadradas (cerca de 800 x 800), JPG, com o nome que está no campo "foto" do array EQUIPE do index.html.
+A página converte para preto e branco sozinha.
