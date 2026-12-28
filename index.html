@@ -91,8 +91,9 @@ section.bloco{padding:96px 0;border-top:1px solid var(--line)}
 .equipe{display:grid;grid-template-columns:repeat(4,1fr);gap:48px 40px}
 .pessoa{display:flex;flex-direction:column;gap:16px}
 .pessoa .foto{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--s2);border:1px solid var(--line)}
-.pessoa .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.96);transition:transform .8s var(--ease),filter .8s var(--ease)}
-.pessoa:hover .foto img{transform:scale(1.03);filter:grayscale(1) contrast(1.1) brightness(1)}
+.pessoa .foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.96);transition:transform .8s var(--ease),filter .6s var(--ease)}
+.pessoa:hover .foto img,.pessoa:focus-within .foto img{transform:scale(1.03);filter:none}
+@media (hover:none){.pessoa.cor .foto img{filter:none}}
 .pessoa .ini{position:absolute;inset:0;display:grid;place-items:center;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-1px;color:var(--t4)}
 .pessoa .ini::after{content:"";position:absolute;left:50%;bottom:-18%;width:62%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--s3)}
 .pessoa .ini span{position:relative;top:-14%;z-index:1}
@@ -232,8 +233,8 @@ footer nav a:hover{color:var(--t1)}
 /* EQUIPE: para trocar a foto, ponha o arquivo em fotos/ com o nome do campo "foto" (quadrada, de preferência 800 x 800).
    Sem o arquivo, aparece o retrato neutro. "papel" é a linha embaixo do nome; "mais", uma frase opcional. */
 const EQUIPE = [
-  { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: '', foto: 'niedson.jpg' },
   { nome: 'Alfredo Andrade', papel: 'Orientador', mais: '', foto: 'alfredo.jpg' },
+  { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 5º período, e ex-aluno do IF, onde estudou Informática. Gosta de análise de dados e estatística e fala inglês, italiano e francês. Desde o primeiro período cria ferramentas para o próprio curso. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
   { nome: 'João Vitor Amaro', papel: 'Dados e privacidade', mais: '', foto: 'joao-vitor.jpg' },
   { nome: 'Valeria Samantha', papel: '', mais: '', foto: 'valeria.jpg' },
   { nome: 'Carol Peiter', papel: '', mais: '', foto: 'carol.jpg' },
@@ -253,6 +254,8 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 document.getElementById('lista-equipe').innerHTML = EQUIPE.map(p => `<article class="pessoa">
   <div class="foto"><div class="ini" aria-hidden="true"><span>${esc(p.nome.split(' ').map(x => x[0]).slice(0, 2).join(''))}</span></div>${p.foto ? `<img src="fotos/${esc(p.foto)}" alt="Retrato de ${esc(p.nome)}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
   <div><h3>${esc(p.nome)}</h3>${p.papel ? `<div class="papel">${esc(p.papel)}</div>` : ''}${p.mais ? `<p class="mais">${esc(p.mais)}</p>` : ''}</div></article>`).join('');
+/* no celular (sem mouse), tocar na foto colore */
+document.getElementById('lista-equipe').addEventListener('click', e => { const p = e.target.closest('.pessoa'); if (p && matchMedia('(hover: none)').matches) p.classList.toggle('cor'); });
 document.getElementById('lista-obrigado').innerHTML = OBRIGADO.map(o => `<article><h3>${esc(o.nome)}</h3><p>${esc(o.txt)}</p></article>`).join('');
 
 /* entrada das seções, uma vez só */
