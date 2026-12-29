@@ -316,10 +316,27 @@
       margin-top: 8px
     }
 
+    .tambem {
+      margin-top: 96px
+    }
+
+    .tambem-t {
+      font-size: 13px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--t3);
+      margin-bottom: 24px
+    }
+
     .obrigado {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 32px 32px
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px
+    }
+
+    .obrigado>div {
+      border-top: 1px solid var(--line);
+      padding-top: 20px
     }
 
     .obrigado h3 {
@@ -332,7 +349,92 @@
       font-size: 13px;
       line-height: 20px;
       color: var(--t3);
-      margin-top: 4px
+      margin-top: 8px
+    }
+
+    .carta {
+      margin-top: 48px;
+      padding: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--s2);
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      grid-template-areas: "r q" "f q";
+      grid-template-rows: auto 1fr;
+      column-gap: 48px
+    }
+
+    .carta-rotulo {
+      grid-area: r
+    }
+
+    .carta blockquote {
+      grid-area: q;
+      max-width: 640px
+    }
+
+    .carta figcaption {
+      grid-area: f;
+      align-self: end
+    }
+
+    .carta-rotulo {
+      font-size: 12px;
+      line-height: 16px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--t4)
+    }
+
+    .carta blockquote {
+      margin-top: 0;
+      display: grid;
+      gap: 16px
+    }
+
+    .carta blockquote p {
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--t2)
+    }
+
+    .carta figcaption {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .carta figcaption img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      filter: grayscale(1);
+      transition: filter .6s var(--ease)
+    }
+
+    .carta:hover figcaption img {
+      filter: none
+    }
+
+    .carta figcaption span {
+      display: flex;
+      flex-direction: column
+    }
+
+    .carta figcaption b {
+      font-size: 14px;
+      line-height: 20px;
+      font-weight: 500;
+      color: var(--t1)
+    }
+
+    .carta figcaption small {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--t3)
     }
 
     .fecho {
@@ -412,6 +514,31 @@
         gap: 24px
       }
 
+      .obrigado {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .tambem {
+        margin-top: 64px
+      }
+
+      .carta {
+        margin-top: 32px;
+        grid-template-columns: 1fr;
+        grid-template-areas: "r" "q" "f";
+        grid-template-rows: auto
+      }
+
+      .carta blockquote {
+        margin-top: 16px;
+        max-width: none
+      }
+
+      .carta figcaption {
+        padding-top: 24px;
+        border-top: 1px solid var(--line)
+      }
+
       .equipe {
         grid-template-columns: repeat(3, 1fr);
         gap: 40px 24px;
@@ -460,6 +587,10 @@
 
       .obrigado {
         grid-template-columns: 1fr
+      }
+
+      .carta {
+        padding: 24px
       }
     }
   </style>
@@ -516,11 +647,25 @@
     </section>
 
     <section class="par" id="agradecimentos" aria-labelledby="t-obrigado">
-      <div class="wrap dois rv">
-        <h2 id="t-obrigado">Agradecimentos</h2>
-        <div>
+      <div class="wrap">
+        <div class="dois rv">
+          <h2 id="t-obrigado">Agradecimentos</h2>
+        </div>
+        <div class="rv">
+          <figure class="carta">
+            <p class="carta-rotulo">Uma mensagem de agradecimento</p>
+            <blockquote>
+              <p>E a cada estudante que abriu o Lister para estudar: obrigado.</p>
+              <p>Aos 8.400 estudantes que usaram o Enemaster, vocês são incríveis e criaram as bases para o Lister.</p>
+              <p>Professor Alfredo abraçou esse projeto desde o início e se esforçou ao máximo para, além de validar, nos ensinar a fazer ciência. Em nome de todos os colegas beneficiados por isso, muito obrigado, professor!</p>
+              <p>Obrigado à UNIVASF, ao CMED e aos que acreditaram.<br><br>Muito obrigado a todos vocês!</p>
+            </blockquote>
+            <figcaption><img src="fotos/niedson.jpg" alt="" width="40" height="40" loading="lazy" decoding="async"><span><b>Niedson Emanoel</b><small>Criador do Lister</small></span></figcaption>
+          </figure>
+        </div>
+        <div class="tambem rv">
+          <h3 class="tambem-t">Agradeço também a</h3>
           <div class="obrigado" id="lista-obrigado"></div>
-          <p class="t-obrigado"><br><br>E a cada estudante que abriu o Lister para estudar: obrigado.<br><br>Obrigado à UNIVASF, ao CMED e aos que acreditaram.<br>Muito obrigado a todos vocês! - Niedson Emanoel.</p>
         </div>
       </div>
     </section>
@@ -540,7 +685,7 @@
     /* EQUIPE: a ordem aqui é a ordem na página. Foto em fotos/ com o nome do campo "foto" (quadrada, cerca de 800 x 800).
        Sem o arquivo, aparece o retrato neutro. "papel" é a linha embaixo do nome; "mais", uma descrição opcional. */
     const EQUIPE = [
-      { nome: 'Alfredo Andrade', papel: 'Médico oftalmologista, Orientador, Pesquisador-Chefe e Coordenador do CMED Petrolina', mais: '(Palavras do Niedson): Professor Alfredo abraçou esse projeto desde o início e se esforçou ao máximo para, além de validar, nos ensinar a fazer ciência. Em nome de todos os colegas beneficiados por isso, muito obrigado, professor!', foto: 'alfras.jpeg' },
+      { nome: 'Alfredo Andrade', papel: 'Médico oftalmologista, Orientador, Pesquisador-Chefe e Coordenador do CMED Petrolina', mais: 'Graduado em Medicina pela UFPE (1993), instituição em que também concluiu a residência em Oftalmologia. É especialista em catarata e doutor em Oftalmologia pela Unifesp (2003). Atua em oftalmologia clínica e cirúrgica, com ênfase em córnea, catarata e banco de olhos, e é perito em Medicina de Tráfego pela Abramet. Docente do curso de Medicina da UNIVASF desde 2010, atualmente professor efetivo e coordenador do Colegiado de Medicina (CMED), leciona também na Faculdade de Medicina Paraíso, em Araripina (PE), cidade em que fundou a clínica CEDO, em 2000.', foto: 'alfras.jpeg' },
       { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 6º período, egresso do IF Sertão PE, onde fez o ensino médio e estudou Informática. Gosta de análise de dados e estatística e fala inglês e francês fluentemente. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
       { nome: 'Diego Rubinakes', papel: 'Psicólogo responsável pela experiência do usuário e pela análise psicométrica.', mais: 'Psicólogo formado pela UNIVASF incrito sob o CRP-PE 02/22599, contribuiu significativamente para o desenvolvimento do Lister, com as análises psicométricas que permitiram o uso da TRI. Também é responsável pela experiência do usuário.', foto: 'diego.jpeg' },
       { nome: 'Manassés Ramos', papel: 'Responsável Jurídico OAB/PE 65.688', mais: 'Aprovado no Exame Nacional da Magistratura (ENAM) e acadêmico de Medicina pela UNIVASF. Pós-graduado em Direito Médico e da Saúde; Direito Tributário; Direito Previdenciário; Direito do Trabalho; Direito Civil e Processo Civil. Presidente da Comissão de Direito Médico da OAB/PE e membro da Associação Paulista de Medicina (APM), é responsável pela consultoria regulatória, adequação à LGPD, compliance em saúde e elaboração dos Termos de Uso e da Política de Privacidade', foto: 'manasses.jpeg' },
