@@ -520,7 +520,7 @@
         <h2 id="t-obrigado">Agradecimentos</h2>
         <div>
           <div class="obrigado" id="lista-obrigado"></div>
-          <p class="t-obrigado"><br><br>E a cada estudante que abriu o Lister para estudar: obrigado.<br><br>Obrigado a UNIVASF, ao CMED e aos que acreditaram.<br>Muito obrigado a todos vocês! - Niedson Emanoel.</p>
+          <p class="t-obrigado"><br><br>E a cada estudante que abriu o Lister para estudar: obrigado.<br><br>Obrigado à UNIVASF, ao CMED e aos que acreditaram.<br>Muito obrigado a todos vocês! - Niedson Emanoel.</p>
         </div>
       </div>
     </section>
@@ -540,12 +540,12 @@
     /* EQUIPE: a ordem aqui é a ordem na página. Foto em fotos/ com o nome do campo "foto" (quadrada, cerca de 800 x 800).
        Sem o arquivo, aparece o retrato neutro. "papel" é a linha embaixo do nome; "mais", uma descrição opcional. */
     const EQUIPE = [
-      { nome: 'Alfredo Andrade', papel: 'Médico oftalmologista, Orientador, Pesquisador Chefe e Coordenador do CMED Petrolina', mais: '(Palavras do Niedson): Professor Alfredo abraçou esse projeto desde o início e se esforçou ao máximo para além de validar, nos ensinar a fazer ciência. Em nome de todos os colegas beneficiados por isso, muito obrigado professor!', foto: 'alfras.jpeg' },
-      { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 6º período, egresso do IF Sertão-PE, onde fez o ensino médio e estudou Informática. Gosta de análise de dados e estatística e fala inglês e francês fluentemente. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
+      { nome: 'Alfredo Andrade', papel: 'Médico oftalmologista, Orientador, Pesquisador-Chefe e Coordenador do CMED Petrolina', mais: '(Palavras do Niedson): Professor Alfredo abraçou esse projeto desde o início e se esforçou ao máximo para, além de validar, nos ensinar a fazer ciência. Em nome de todos os colegas beneficiados por isso, muito obrigado, professor!', foto: 'alfras.jpeg' },
+      { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 6º período, egresso do IF Sertão PE, onde fez o ensino médio e estudou Informática. Gosta de análise de dados e estatística e fala inglês e francês fluentemente. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
       { nome: 'Diego Rubinakes', papel: 'Psicólogo responsável pela experiência do usuário e responsável pela análise psicométrica.', mais: 'Psicólogo formado pela UNIVASF, contribuiu significativamente para o desenvolvimento do Lister, com as análises psicométricas que permitiram o uso da TRI. Também é responsável pela experiência do usuário.', foto: 'diego.jpeg' },
       { nome: 'Manassés Ramos', papel: 'Responsável Jurídico', mais: 'Advogado inscrito na OAB/PE sob o nº 65.688 e estudante de medicina da UNIVASF do 5º período. Manassés ajudou na redação dos termos de uso e da política de privacidade.', foto: 'manasses.jpeg' },
-      { nome: 'João Vitor Amaro', papel: 'Controle de Qualidade QA', mais: 'É estudante de medicina do 9º período pela UNIVASF, responsável pela Experiência do Usuário na visão de um Estudante de medicina e responsável pela guarda de dados.', foto: 'jv.png' },
-      { nome: 'Ashley Henrique', papel: 'Aprovado com o Enemaster', mais: 'Estudante de Engenharia da Computação na UNIVASF, no 3º período. Ajuda no desenvolvimento da plataforma desde os primórdios quando era Enemaster. Foi aprovado utilizando ela.', foto: 'henry.jpeg' },
+      { nome: 'João Vitor', papel: 'Controle de Qualidade QA', mais: 'É estudante de medicina do 9º período pela UNIVASF, responsável pela Experiência do Usuário na visão de um estudante de medicina e responsável pela guarda de dados.', foto: 'jv.png' },
+      { nome: 'Ashley Henrique', papel: 'Aprovado com o Enemaster', mais: 'Estudante de Engenharia da Computação na UNIVASF, no 3º período. Ajuda no desenvolvimento da plataforma desde os primórdios, quando era Enemaster. Foi aprovado utilizando-a.', foto: 'henry.jpeg' },
       { nome: 'Carol Peiter', papel: 'Testadora Beta da Plataforma', mais: 'Carol é estudante de medicina do 5º período e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário. Também acompanha desde os primórdios com o Enemaster.', foto: 'cpeiter.jpeg' },
       { nome: 'Valeria Samantha', papel: 'Testadora Beta da Plataforma', mais: 'Samantha é estudante de medicina do 5º período e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário.', foto: 'samas.jpeg' },
     ];
@@ -553,7 +553,7 @@
       { nome: 'Colegiado de Medicina da UNIVASF', txt: 'Pelo apoio ao projeto e à pesquisa que vai avaliar o Lister com os estudantes.' },
       { nome: 'Inep', txt: 'Pelos microdados e parâmetros públicos do Enamed, que tornam a nota pela TRI possível.' },
       { nome: 'Ebserh/HU Brasil e FGV', txt: 'Pela publicação do resultado do Enare, de onde vêm as notas de corte.' },
-      { nome: 'COINFO IFSertaoPE Petrolina', txt: 'Local de onde eu vim, que me ensinou os fundamentos da programação e principalmente a resolver problemas. Muito obrigado a meus professores e a toda COINFO.' },
+      { nome: 'COINFO IF Sertão PE Petrolina', txt: 'Local de onde eu vim, que me ensinou os fundamentos da programação e principalmente a resolver problemas. Muito obrigado a meus professores e a toda COINFO.' },
     ];
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     document.getElementById('lista-equipe').innerHTML = EQUIPE.map(p => `<article class="pessoa">
