@@ -1,193 +1,570 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sobre o Lister · Equipe e agradecimentos</title>
-<meta name="description" content="Quem faz o Lister, o banco de questões do Enamed com a nota pela TRI oficial, e a quem ele deve existir.">
-<meta name="theme-color" content="#08090a">
-<link rel="canonical" href="https://sobre.glia.med.br/">
-<link rel="icon" href="img/lister-128.png">
-<link rel="apple-touch-icon" href="img/lister-512.png">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Sobre o Lister">
-<meta property="og:description" content="Quem faz o Lister e a quem ele deve existir.">
-<meta property="og:url" content="https://sobre.glia.med.br/">
-<meta property="og:image" content="https://sobre.glia.med.br/img/og-lister.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#08090a;--s2:#141516;--s3:#1c1d1f;--line:#1f2023;--t1:#f7f8f8;--t2:#d0d6e0;--t3:#8a8f98;--t4:#62666d;--ease:cubic-bezier(0.22,1,0.36,1)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--bg);color:var(--t1);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{font-family:Onest,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:24px;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-h1,h2,h3{font-weight:500;text-wrap:balance}
-p{text-wrap:pretty}
-:focus-visible{outline:2px solid #d98f52;outline-offset:3px;border-radius:4px}
-.skip{position:absolute;left:-9999px;top:8px;z-index:50;background:var(--t1);color:var(--bg);padding:8px 12px;border-radius:8px}
-.skip:focus{left:16px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sobre o Lister · Equipe e agradecimentos</title>
+  <meta name="description"
+    content="Quem faz o Lister, o banco de questões do Enamed com a nota pela TRI oficial, e a quem ele deve existir.">
+  <meta name="theme-color" content="#08090a">
+  <link rel="canonical" href="https://sobre.glia.med.br/">
+  <link rel="icon" href="img/lister-128.png">
+  <link rel="apple-touch-icon" href="img/lister-512.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sobre o Lister">
+  <meta property="og:description" content="Quem faz o Lister e a quem ele deve existir.">
+  <meta property="og:url" content="https://sobre.glia.med.br/">
+  <meta property="og:image" content="https://sobre.glia.med.br/img/og-lister.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #08090a;
+      --s2: #141516;
+      --s3: #1c1d1f;
+      --line: #1f2023;
+      --t1: #f7f8f8;
+      --t2: #d0d6e0;
+      --t3: #8a8f98;
+      --t4: #62666d;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1)
+    }
 
-header.topo{position:sticky;top:0;z-index:20;background:rgba(8,9,10,.8);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-header.topo .wrap{height:64px;display:flex;align-items:center;gap:24px}
-.marca{display:flex;align-items:center;gap:8px;font-weight:500;font-size:16px}
-.marca img{width:22px;height:22px;border-radius:6px}
-header.topo nav{margin-left:auto;display:flex;align-items:center;gap:24px}
-header.topo nav a{font-size:14px;line-height:20px;color:var(--t3);transition:color .3s var(--ease)}
-header.topo nav a:hover{color:var(--t1)}
-header.topo nav a.ir{color:var(--t2)}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
 
-.hero{padding:160px 0 128px}
-.hero h1{font-size:60px;line-height:64px;letter-spacing:-1.8px;max-width:760px}
-.hero p{margin-top:24px;font-size:16px;line-height:24px;color:var(--t3);max-width:480px}
+    html {
+      background: var(--bg);
+      color: var(--t1);
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth
+    }
 
-section.par{padding:96px 0;border-top:1px solid var(--line)}
-.dois{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.dois h2{font-size:40px;line-height:44px;letter-spacing:-1px;max-width:420px}
-.lead{font-size:24px;line-height:32px;color:var(--t1);letter-spacing:-.3px;max-width:480px}
-.txt{margin-top:32px;max-width:440px;display:grid;gap:16px}
-.txt p{font-size:15px;line-height:24px;color:var(--t3)}
-.txt b{color:var(--t2);font-weight:500}
-.txt a{color:var(--t2);text-decoration:underline;text-decoration-color:var(--t4);text-underline-offset:3px;transition:text-decoration-color .3s var(--ease)}
-.txt a:hover{text-decoration-color:var(--t2)}
+    body {
+      font-family: Onest, system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 24px;
+      -webkit-font-smoothing: antialiased
+    }
 
-.equipe{display:grid;grid-template-columns:repeat(4,1fr);gap:48px 32px;margin-top:80px}
-.pessoa{display:flex;flex-direction:column;gap:16px}
-.pessoa .foto{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--s2)}
-.pessoa .foto img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.06) brightness(.96);transition:transform .8s var(--ease),filter .6s var(--ease)}
-.pessoa:hover .foto img,.pessoa:focus-within .foto img{transform:scale(1.03);filter:none}
-@media (hover:none){.pessoa.cor .foto img{filter:none}}
-.pessoa .vazio::before{content:"";position:absolute;left:50%;top:24%;width:28%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--s3)}
-.pessoa .vazio::after{content:"";position:absolute;left:50%;bottom:-20%;width:60%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--s3)}
-.pessoa h3{font-size:15px;line-height:20px;font-weight:500}
-.pessoa .papel{font-size:13px;line-height:20px;color:var(--t3);margin-top:2px}
-.pessoa .mais{font-size:13px;line-height:20px;color:var(--t4);margin-top:8px}
+    a {
+      color: inherit;
+      text-decoration: none
+    }
 
-.obrigado{display:grid;grid-template-columns:1fr 1fr;gap:32px 32px}
-.obrigado h3{font-size:15px;line-height:20px;font-weight:500}
-.obrigado p{font-size:13px;line-height:20px;color:var(--t3);margin-top:4px}
-.fecho{margin-top:64px;font-size:15px;line-height:24px;color:var(--t3);max-width:440px}
+    img {
+      display: block;
+      max-width: 100%
+    }
 
-footer{border-top:1px solid var(--line);padding:40px 0 56px}
-footer .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-footer .marca{font-size:13px;color:var(--t3)}
-footer .marca img{width:18px;height:18px;opacity:.9}
-footer nav{display:flex;gap:24px;flex-wrap:wrap}
-footer nav a{font-size:13px;line-height:20px;color:var(--t3);transition:color .3s var(--ease)}
-footer nav a:hover{color:var(--t1)}
+    h1,
+    h2,
+    h3 {
+      font-weight: 500;
+      text-wrap: balance
+    }
 
-.rv{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.rv.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{transform:none;transition:opacity .4s linear}.pessoa .foto img{transition:none}}
+    p {
+      text-wrap: pretty
+    }
 
-@media (max-width:900px){
-  .dois{grid-template-columns:1fr;gap:24px}
-  .equipe{grid-template-columns:repeat(3,1fr);gap:40px 24px;margin-top:56px}
-}
-@media (max-width:640px){
-  .wrap{padding:0 20px}
-  header.topo nav a.lk{display:none}
-  .hero{padding:112px 0 80px}
-  .hero h1{font-size:36px;line-height:40px;letter-spacing:-1px}
-  section.par{padding:64px 0}
-  .dois h2{font-size:30px;line-height:36px}
-  .lead{font-size:20px;line-height:28px}
-  .equipe{grid-template-columns:1fr 1fr;gap:32px 16px;margin-top:40px}
-  .obrigado{grid-template-columns:1fr}
-}
-</style>
+    :focus-visible {
+      outline: 2px solid #d98f52;
+      outline-offset: 3px;
+      border-radius: 4px
+    }
+
+    .skip {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      z-index: 50;
+      background: var(--t1);
+      color: var(--bg);
+      padding: 8px 12px;
+      border-radius: 8px
+    }
+
+    .skip:focus {
+      left: 16px
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 32px
+    }
+
+    header.topo {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8, 9, 10, .8);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line)
+    }
+
+    header.topo .wrap {
+      height: 64px;
+      display: flex;
+      align-items: center;
+      gap: 24px
+    }
+
+    .marca {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 16px
+    }
+
+    .marca img {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px
+    }
+
+    header.topo nav {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 24px
+    }
+
+    header.topo nav a {
+      font-size: 14px;
+      line-height: 20px;
+      color: var(--t3);
+      transition: color .3s var(--ease)
+    }
+
+    header.topo nav a:hover {
+      color: var(--t1)
+    }
+
+    header.topo nav a.ir {
+      color: var(--t2)
+    }
+
+    .hero {
+      padding: 160px 0 128px
+    }
+
+    .hero h1 {
+      font-size: 60px;
+      line-height: 64px;
+      letter-spacing: -1.8px;
+      max-width: 760px
+    }
+
+    .hero p {
+      margin-top: 24px;
+      font-size: 16px;
+      line-height: 24px;
+      color: var(--t3);
+      max-width: 480px
+    }
+
+    section.par {
+      padding: 96px 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .dois {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px
+    }
+
+    .dois h2 {
+      font-size: 40px;
+      line-height: 44px;
+      letter-spacing: -1px;
+      max-width: 420px
+    }
+
+    .lead {
+      font-size: 24px;
+      line-height: 32px;
+      color: var(--t1);
+      letter-spacing: -.3px;
+      max-width: 480px
+    }
+
+    .txt {
+      margin-top: 32px;
+      max-width: 440px;
+      display: grid;
+      gap: 16px
+    }
+
+    .txt p {
+      font-size: 15px;
+      line-height: 24px;
+      color: var(--t3)
+    }
+
+    .txt b {
+      color: var(--t2);
+      font-weight: 500
+    }
+
+    .txt a {
+      color: var(--t2);
+      text-decoration: underline;
+      text-decoration-color: var(--t4);
+      text-underline-offset: 3px;
+      transition: text-decoration-color .3s var(--ease)
+    }
+
+    .txt a:hover {
+      text-decoration-color: var(--t2)
+    }
+
+    .equipe {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 48px 32px;
+      margin-top: 80px
+    }
+
+    .pessoa {
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    .pessoa .foto {
+      position: relative;
+      aspect-ratio: 1;
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--s2)
+    }
+
+    .pessoa .foto img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(1) contrast(1.06) brightness(.96);
+      transition: transform .8s var(--ease), filter .6s var(--ease)
+    }
+
+    .pessoa:hover .foto img,
+    .pessoa:focus-within .foto img {
+      transform: scale(1.03);
+      filter: none
+    }
+
+    @media (hover:none) {
+      .pessoa.cor .foto img {
+        filter: none
+      }
+    }
+
+    .pessoa .vazio::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 24%;
+      width: 28%;
+      aspect-ratio: 1;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: var(--s3)
+    }
+
+    .pessoa .vazio::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: -20%;
+      width: 60%;
+      aspect-ratio: 1;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: var(--s3)
+    }
+
+    .pessoa h3 {
+      font-size: 15px;
+      line-height: 20px;
+      font-weight: 500
+    }
+
+    .pessoa .papel {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--t3);
+      margin-top: 2px
+    }
+
+    .pessoa .mais {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--t4);
+      margin-top: 8px
+    }
+
+    .obrigado {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px 32px
+    }
+
+    .obrigado h3 {
+      font-size: 15px;
+      line-height: 20px;
+      font-weight: 500
+    }
+
+    .obrigado p {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--t3);
+      margin-top: 4px
+    }
+
+    .fecho {
+      margin-top: 64px;
+      font-size: 15px;
+      line-height: 24px;
+      color: var(--t3);
+      max-width: 440px
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 40px 0 56px
+    }
+
+    footer .wrap {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap
+    }
+
+    footer .marca {
+      font-size: 13px;
+      color: var(--t3)
+    }
+
+    footer .marca img {
+      width: 18px;
+      height: 18px;
+      opacity: .9
+    }
+
+    footer nav {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap
+    }
+
+    footer nav a {
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--t3);
+      transition: color .3s var(--ease)
+    }
+
+    footer nav a:hover {
+      color: var(--t1)
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .8s var(--ease), transform .8s var(--ease)
+    }
+
+    .rv.on {
+      opacity: 1;
+      transform: none
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .rv {
+        transform: none;
+        transition: opacity .4s linear
+      }
+
+      .pessoa .foto img {
+        transition: none
+      }
+    }
+
+    @media (max-width:900px) {
+      .dois {
+        grid-template-columns: 1fr;
+        gap: 24px
+      }
+
+      .equipe {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px 24px;
+        margin-top: 56px
+      }
+    }
+
+    @media (max-width:640px) {
+      .wrap {
+        padding: 0 20px
+      }
+
+      header.topo nav a.lk {
+        display: none
+      }
+
+      .hero {
+        padding: 112px 0 80px
+      }
+
+      .hero h1 {
+        font-size: 36px;
+        line-height: 40px;
+        letter-spacing: -1px
+      }
+
+      section.par {
+        padding: 64px 0
+      }
+
+      .dois h2 {
+        font-size: 30px;
+        line-height: 36px
+      }
+
+      .lead {
+        font-size: 20px;
+        line-height: 28px
+      }
+
+      .equipe {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px 16px;
+        margin-top: 40px
+      }
+
+      .obrigado {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
 </head>
+
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo">
-  <div class="wrap">
-    <a class="marca" href="https://lister.glia.med.br/"><img src="img/lister-128.png" alt="" width="22" height="22">Lister</a>
-    <nav aria-label="Principal"><a class="lk" href="#equipe">Equipe</a><a class="lk" href="#agradecimentos">Agradecimentos</a><a class="ir" href="https://lister.glia.med.br/">Abrir o Lister ↗</a></nav>
-  </div>
-</header>
-
-<main id="conteudo">
-  <section class="hero">
-    <div class="wrap rv">
-      <h1>Um projeto de estudantes, feito com a ajuda de muita gente</h1>
-      <p>O Lister é um banco gratuito de questões do Enamed, com a nota pela TRI oficial. Esta página é para contar quem o faz e agradecer a quem tornou isso possível.</p>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="https://lister.glia.med.br/"><img src="img/lister-128.png" alt="" width="22"
+          height="22">Lister</a>
+      <nav aria-label="Principal"><a class="lk" href="#equipe">Equipe</a><a class="lk"
+          href="#agradecimentos">Agradecimentos</a><a class="ir" href="https://lister.glia.med.br/">Abrir o Lister ↗</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <section class="par" id="historia" aria-labelledby="t-historia">
-    <div class="wrap dois rv">
-      <h2 id="t-historia">Uma história que começou com o Enem</h2>
-      <div>
-        <p class="lead">O Lister começou bem antes da faculdade de Medicina.</p>
-        <div class="txt">
-          <p>Ele nasceu do <b>ENEMASTER</b>, plataforma pública e de código aberto que Niedson construiu enquanto se preparava para o Enem, e que o ajudou a ser aprovado na UNIVASF e na UFMG, além de ajudar outros estudantes. O motor <a href="https://glex.glia.med.br/">GLEX</a>, que calcula domínio, retenção e prioridade de cada tema, veio da <b>Gliamed</b>.</p>
-          <p>É gratuito e é feito por estudantes e professores do curso de Medicina da <b>Universidade Federal do Vale do São Francisco</b>, em Petrolina. O nome homenageia <b>Joseph Lister</b>, que mudou a cirurgia ao levar método e evidência para a prática.</p>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="wrap rv">
+        <h1>Um projeto de estudantes, feito com a ajuda de muita gente</h1>
+        <p>O Lister é um banco gratuito de questões do Enamed, com a nota pela TRI oficial. Esta página é para contar
+          quem o faz e agradecer a quem tornou isso possível.</p>
+      </div>
+    </section>
+
+    <section class="par" id="historia" aria-labelledby="t-historia">
+      <div class="wrap dois rv">
+        <h2 id="t-historia">Uma história que começou com o Enem</h2>
+        <div>
+          <p class="lead">O Lister começou bem antes da faculdade de Medicina.</p>
+          <div class="txt">
+            <p>Ele nasceu do <b>Enemaster</b>, plataforma pública e de código aberto que Niedson construiu enquanto se
+              preparava para o Enem, e que o ajudou a ser aprovado na UNIVASF e na UFMG, ambas aprovações em medicina, além de ajudar outros
+              estudantes.<br><br>O algoritmo de recomendação <a href="https://glex.glia.med.br/">GLEX™</a>, que calcula domínio, retenção e
+              prioridade de cada tema, veio da <b>Gliamed</b>.</p>
+            <p>É gratuito e é feito por estudantes e professores do curso de Medicina da <b>Universidade Federal do Vale
+                do São Francisco</b>, em Petrolina. O nome homenageia <b>Joseph Lister</b>, que mudou a cirurgia ao
+              levar método e evidência para a prática.</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="par" id="equipe" aria-labelledby="t-equipe">
+    <section class="par" id="equipe" aria-labelledby="t-equipe">
+      <div class="wrap">
+        <div class="dois rv">
+          <h2 id="t-equipe">A equipe por trás do Lister</h2>
+          <p class="lead">Estudantes e professores do curso de Medicina da UNIVASF que dividem o tempo entre a faculdade
+            e o projeto.</p>
+        </div>
+        <div class="equipe rv" id="lista-equipe"></div>
+      </div>
+    </section>
+
+    <section class="par" id="agradecimentos" aria-labelledby="t-obrigado">
+      <div class="wrap dois rv">
+        <h2 id="t-obrigado">Agradecimentos</h2>
+        <div>
+          <div class="obrigado" id="lista-obrigado"></div>
+          <p class="t-obrigado"><br><br>E a cada estudante que abriu o Lister para estudar: obrigado.<br><br>Obrigado a UNIVASF, ao CMED e aos que acreditaram. Muito obrigado a todos vocês!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="wrap">
-      <div class="dois rv">
-        <h2 id="t-equipe">A equipe por trás do Lister</h2>
-        <p class="lead">Estudantes e professores do curso de Medicina da UNIVASF que dividem o tempo entre a faculdade e o projeto.</p>
-      </div>
-      <div class="equipe rv" id="lista-equipe"></div>
+      <span class="marca"><img src="img/lister-128.png" alt="" width="18" height="18">Lister · Gliamed Learning Experience Engine GLEX™</span>
+      <nav aria-label="Rodapé"><a href="https://lister.glia.med.br/">Lister</a><a
+          href="https://glex.glia.med.br/">GLEX™</a><a
+          href="https://lister.glia.med.br/privacidade.html">Privacidade</a><a
+          href="https://lister.glia.med.br/termos.html">Termos de uso</a></nav>
     </div>
-  </section>
+  </footer>
 
-  <section class="par" id="agradecimentos" aria-labelledby="t-obrigado">
-    <div class="wrap dois rv">
-      <h2 id="t-obrigado">Agradecimentos</h2>
-      <div>
-        <div class="obrigado" id="lista-obrigado"></div>
-        <p class="fecho">E a cada estudante que abriu o Lister para estudar: obrigado.</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span class="marca"><img src="img/lister-128.png" alt="" width="18" height="18">Lister · UNIVASF, Petrolina</span>
-    <nav aria-label="Rodapé"><a href="https://lister.glia.med.br/">Lister</a><a href="https://glex.glia.med.br/">GLEX</a><a href="https://lister.glia.med.br/privacidade.html">Privacidade</a><a href="https://lister.glia.med.br/termos.html">Termos de uso</a></nav>
-  </div>
-</footer>
-
-<script>
-/* EQUIPE: a ordem aqui é a ordem na página. Foto em fotos/ com o nome do campo "foto" (quadrada, cerca de 800 x 800).
-   Sem o arquivo, aparece o retrato neutro. "papel" é a linha embaixo do nome; "mais", uma descrição opcional. */
-const EQUIPE = [
-  { nome: 'Alfredo Andrade', papel: 'Orientador', mais: '', foto: 'alfredo.jpg' },
-  { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 6º período, egresso do IF Sertão-PE, onde fez o ensino médio e estudou Informática. Gosta de análise de dados e estatística e fala inglês e francês fluentemente. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
-  { nome: 'João Vitor Amaro', papel: 'Dados e privacidade', mais: '', foto: 'joao-vitor.jpg' },
-  { nome: 'Diego Rubinakes', papel: '', mais: '', foto: 'diego.jpg' },
-  { nome: 'Valeria Samantha', papel: '', mais: '', foto: 'valeria.jpg' },
-  { nome: 'Carol Peiter', papel: '', mais: '', foto: 'carol.jpg' },
-  { nome: 'Ashley Henrique', papel: '', mais: '', foto: 'ashley.jpg' },
-];
-const OBRIGADO = [
-  { nome: 'Colegiado de Medicina da UNIVASF', txt: 'Pelo apoio ao projeto e à pesquisa que vai avaliar o Lister com os estudantes.' },
-  { nome: 'Manassés Ramos', txt: 'Pela redação dos termos de uso e da política de privacidade.' },
-  { nome: 'Inep', txt: 'Pelos microdados e parâmetros públicos do Enamed, que tornam a nota pela TRI possível.' },
-  { nome: 'Ebserh e FGV', txt: 'Pela publicação do resultado do Enare, de onde vêm as notas de corte.' },
-  { nome: 'Gliamed', txt: 'O projeto que veio antes e deixou o motor GLEX como herança.' },
-  { nome: 'Quem testou primeiro', txt: 'Os colegas que usaram as versões iniciais e apontaram cada erro.' },
-];
-const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-document.getElementById('lista-equipe').innerHTML = EQUIPE.map(p => `<article class="pessoa">
+  <script>
+    /* EQUIPE: a ordem aqui é a ordem na página. Foto em fotos/ com o nome do campo "foto" (quadrada, cerca de 800 x 800).
+       Sem o arquivo, aparece o retrato neutro. "papel" é a linha embaixo do nome; "mais", uma descrição opcional. */
+    const EQUIPE = [
+      { nome: 'Alfredo Andrade', papel: 'Médico Oftamologista, Orientador, Pesquisador Chefe e Coordenador do CMED Petrolina', mais: '(Palavras do Niedson): Professor Alfredo abraçou esse projeto desde o início e se esforçou ao máximo para além de validar, nos ensinar a fazer ciência. Em nome de todos os colegas beneficiados por isso, muito obrigado professor!', foto: 'alfras.jpeg' },
+      { nome: 'Niedson Emanoel', papel: 'Criador do Lister', mais: 'Estudante de Medicina na UNIVASF, no 6º período, egresso do IF Sertão-PE, onde fez o ensino médio e estudou Informática. Gosta de análise de dados e estatística e fala inglês e francês fluentemente. Antes do Lister fez o ENEMASTER, público e de código aberto, com a mesma base: nota pela TRI e microdados oficiais.', foto: 'niedson.jpg' },
+      { nome: 'Diego Rubinakes', papel: 'Psicólogo responsável pela experiência do usuário e responsável pela análise psicométrica.', mais: 'Psicólogo formado pela UNIVASF, contribuiu significativamente para o desenvolvimento do Lister, com as análises psicométricas que permitiram o uso da TRI. Também é responsável pela experiência do usuário.', foto: 'diego.jpeg' },
+      { nome: 'Manassés Ramos', papel: 'Responsável Jurídico', mais: 'Advogado inscrito na OAB/PE sob o nº 65.688 e estudante de medicina da UNIVASF do 5º período. Manassés ajudou na redação dos termos de uso e da política de privacidade.', foto: 'manasses.jpeg' },
+      { nome: 'João Vitor Amaro', papel: 'Controle de Qualidade QA', mais: 'É estudante de medicina do 9º período pela UNIVASF, responsável pela Experiência do Usuário na visão de um Estudante de medicina e responsável pela guarda de dados.', foto: 'jv.png' },
+      { nome: 'Ashley Henrique', papel: 'Aprovado com o Enemaster', mais: 'Estudante de Engenharia da Computação na UNIVASF, no 3º período. Ajuda no desenvolvimento da plataforma desde os primórdios quando era Enemaster. Foi aprovado utilizando ela.', foto: 'henry.jpeg' },
+      { nome: 'Carol Peiter', papel: 'Testadora Beta da Plataforma', mais: 'Carol é estudante de medicina do 5º período, pela UNOCHAPECÓ e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário. Também acompanha desde os primórdios com o Enemaster.', foto: 'cpeiter.jpeg' },
+      { nome: 'Valeria Samantha', papel: 'Testadora Beta da Plataforma', mais: 'Samantha é estudante de medicina do 5º período, pela UNINASSAU e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário.', foto: 'samas.jpeg' },
+    ];
+    const OBRIGADO = [
+      { nome: 'Colegiado de Medicina da UNIVASF', txt: 'Pelo apoio ao projeto e à pesquisa que vai avaliar o Lister com os estudantes.' },
+      { nome: 'Inep', txt: 'Pelos microdados e parâmetros públicos do Enamed, que tornam a nota pela TRI possível.' },
+      { nome: 'Ebserh/HU Brasil e FGV', txt: 'Pela publicação do resultado do Enare, de onde vêm as notas de corte.' },
+      { nome: 'COINFO IFSertaoPE Petrolina', txt: 'Local de onde eu vim, que me ensinou os fundamentos da programação e principalmente a resolver problemas. Muito obrigado a meus professores e a toda COINFO.' },
+    ];
+    const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    document.getElementById('lista-equipe').innerHTML = EQUIPE.map(p => `<article class="pessoa">
   <div class="foto vazio">${p.foto ? `<img src="fotos/${esc(p.foto)}" alt="Retrato de ${esc(p.nome)}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
   <div><h3>${esc(p.nome)}</h3>${p.papel ? `<div class="papel">${esc(p.papel)}</div>` : ''}${p.mais ? `<p class="mais">${esc(p.mais)}</p>` : ''}</div></article>`).join('');
-document.getElementById('lista-obrigado').innerHTML = OBRIGADO.map(o => `<div><h3>${esc(o.nome)}</h3><p>${esc(o.txt)}</p></div>`).join('');
-/* no celular (sem mouse), tocar na foto colore */
-document.getElementById('lista-equipe').addEventListener('click', e => { const p = e.target.closest('.pessoa'); if (p && matchMedia('(hover: none)').matches) p.classList.toggle('cor'); });
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
-</script>
+    document.getElementById('lista-obrigado').innerHTML = OBRIGADO.map(o => `<div><h3>${esc(o.nome)}</h3><p>${esc(o.txt)}</p></div>`).join('');
+    /* no celular (sem mouse), tocar na foto colore */
+    document.getElementById('lista-equipe').addEventListener('click', e => { const p = e.target.closest('.pessoa'); if (p && matchMedia('(hover: none)').matches) p.classList.toggle('cor'); });
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  </script>
 </body>
+
 </html>
