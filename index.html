@@ -229,9 +229,11 @@
       text-decoration-color: var(--t2)
     }
 
+    /* colunas escolhidas pelo script conforme o número de pessoas, para nenhuma foto ficar sozinha na última linha
+       (9 pessoas: 3 x 3 no computador e no tablet; no celular, 2 colunas com a primeira pessoa ocupando a linha toda) */
     .equipe {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(var(--cols-d, 4), 1fr);
       gap: 48px 32px;
       margin-top: 80px
     }
@@ -540,7 +542,7 @@
       }
 
       .equipe {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(var(--cols-t, 3), 1fr);
         gap: 40px 24px;
         margin-top: 56px
       }
@@ -580,9 +582,18 @@
       }
 
       .equipe {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(var(--cols-m, 2), 1fr);
         gap: 32px 16px;
         margin-top: 40px
+      }
+
+      /* sobra uma pessoa no celular: a primeira ocupa a linha inteira, com a foto ao lado do texto */
+      .equipe.sobra-m>.pessoa:first-child {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        align-items: start
       }
 
       .obrigado {
@@ -694,7 +705,6 @@
       { nome: 'Carol Peiter', papel: 'Aprovada com o Enemaster em Medicina na UFFS e UNOCHAPECÓ', mais: 'Carol é estudante de Medicina do 5º período e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário. Acompanha o projeto desde os primórdios, com o Enemaster.', foto: 'cpeiter.jpeg' },
       { nome: 'Ashley Henrique', papel: 'Aprovado com o Enemaster', mais: 'Estudante de Engenharia da Computação na UNIVASF, no 3º período. Ajuda no desenvolvimento da plataforma desde os primórdios, quando era Enemaster. Foi aprovado utilizando-a.', foto: 'henry.jpeg' },
       { nome: 'Valeria Samantha', papel: 'Testadora Beta da Plataforma', mais: 'Samantha é estudante de Medicina do 5º período e uma das primeiras testadoras do Lister, contribuindo significativamente para a melhoria da experiência do usuário.', foto: 'samas.jpeg' },
-     // { nome: 'Nywya Suellen', papel: 'Ciência de dados e qualidade', mais: 'Egressa do IF Sertão PE, Discente de Ciências da Computação. Atua em ciência de dados e inteligência artificial. Possui certificação em Data Science do Google. Fez pela USP um curso de análise de dados que cobre clusterização, análise fatorial e análise de componentes principais (PCA). Também tem formação em processos e qualidade e está tirando a certificação Yellow Belt.', foto: 'nsuellens.jpeg' },
 
     ];
 
@@ -709,6 +719,13 @@
     document.getElementById('lista-equipe').innerHTML = EQUIPE.map(p => `<article class="pessoa">
   <div class="foto vazio">${p.foto ? `<img src="fotos/${esc(p.foto)}" alt="Retrato de ${esc(p.nome)}" loading="lazy" decoding="async" onerror="this.remove()">` : ''}</div>
   <div><h3>${esc(p.nome)}</h3>${p.papel ? `<div class="papel">${esc(p.papel)}</div>` : ''}${p.mais ? `<p class="mais">${esc(p.mais)}</p>` : ''}</div></article>`).join('');
+    /* nenhuma foto sozinha na última linha: em cada tamanho de tela, o maior número de colunas que divide a equipe */
+    (() => {
+      const el = document.getElementById('lista-equipe'), n = EQUIPE.length;
+      const cols = max => { for (let c = max; c >= 2; c--) if (n % c === 0) return c; return max; };
+      el.style.setProperty('--cols-d', cols(4)); el.style.setProperty('--cols-t', cols(3)); el.style.setProperty('--cols-m', cols(2));
+      el.classList.toggle('sobra-m', n % cols(2) !== 0);
+    })();
     document.getElementById('lista-obrigado').innerHTML = OBRIGADO.map(o => `<div><h3>${esc(o.nome)}</h3><p>${esc(o.txt)}</p></div>`).join('');
     /* no celular (sem mouse), tocar na foto colore */
     document.getElementById('lista-equipe').addEventListener('click', e => { const p = e.target.closest('.pessoa'); if (p && matchMedia('(hover: none)').matches) p.classList.toggle('cor'); });
